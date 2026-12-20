@@ -1,7 +1,7 @@
 @echo off
 setlocal
 cd /d "%~dp0"
-set "REMOTE=https://github.com/japneet9038ai25-cell/philosophy-archive-showcase.git"
+set "REMOTE=https://github.com/Mr2007Virk/Archive-work.git"
 where git >nul 2>nul
 if errorlevel 1 (echo Install Git for Windows first.& pause& exit /b 1)
 if not exist .git (
